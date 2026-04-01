@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <title>ITAcademy - Shop</title>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="home.html" title="Go to home page">
+                ITAcademy
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="home.html" title="Go to home page">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="shop.html" title="View all products">Shop</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html" title="About us">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html" title="Contact us">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#sale" title="View sales">Sale!</a></li>
+                </ul>
+                <div class="d-flex gap-2 align-items-center">
+                    <form class="nav-search me-2" role="search">
+                        <input class="form-control form-control-sm nav-search-input" type="search" placeholder="Search" aria-label="Search products">
+                        <span class="nav-search-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="11" cy="11" r="7"></circle>
+                                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                            </svg>
+                        </span>
+                    </form>
+                    <a class="btn btn-outline-primary btn-sm border-0" href="cart.html" title="View shopping cart">
+                        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+                            <path d="M6 6h15l-2 9H8L6 6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
+                            <circle cx="9" cy="20" r="1.5" fill="currentColor"></circle>
+                            <circle cx="18" cy="20" r="1.5" fill="currentColor"></circle>
+                        </svg>
+                        Cart
+                    </a>
+                    <a class="btn btn-primary btn-sm" href="login.html" title="Login to your account">
+                        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                            <circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"></circle>
+                            <path d="M4 20c1.5-3.5 5-5 8-5s6.5 1.5 8 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+                        </svg>
+                        Login
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="mininavbar bg-light py-2 border-bottom">
+        <div class="container-fluid">
+            <p class="mb-0">
+                <a href="home.html" class="mininavbar2">Home</a> > <a href="shop.html" class="mininavbar2">Shop</a> > <span>View All</span>
+            </p>
+        </div>
+    </section>
+
+    <h2>View All Products</h2>
+
+    <div class="view-options">
+        <div class="view-icons">
+            <div class="icon-single"></div>
+            <div class="icon-split">
+                <div class="split-left"></div>
+                <div class="split-right"></div>
+            </div>
+            <div class="icon-grid">
+                <div class="grid-cell"></div>
+                <div class="grid-cell"></div>
+                <div class="grid-cell"></div>
+                <div class="grid-cell"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="second-div"></div>
+
+    <div class="container">
+        <aside class="sidebar">
+            <h3 class="filters-title">Filters</h3>
+            
+            <div class="filter-section">
+                <div class="filter-header">
+                    <span>Price</span>
+                    <span class="arrow-right">›</span>
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <div class="filter-header">
+                    <span>Brand</span>
+                    <span class="arrow-down">∨</span>
+                </div>
+                <div class="filter-options">
+                    <label class="checkbox-item">
+                        <input type="checkbox" checked>
+                        <span>Zara</span>
+                    </label>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span>H&M</span>
+                    </label>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span>BERSHKA</span>
+                    </label>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span>KOTON</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <div class="filter-header">
+                    <span>Categories</span>
+                    <span class="arrow-down">∨</span>
+                </div>
+                <div class="filter-options">
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span>Fleece</span>
+                    </label>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span>Sweaters</span>
+                    </label>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span>Shirts</span>
+                    </label>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span>T-Shirts</span>
+                    </label>
+                    <label class="checkbox-item">
+                        <input type="checkbox" checked>
+                        <span>All Items</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <div class="filter-header">
+                    <span>Collection</span>
+                    <span class="arrow-down">∨</span>
+                </div>
+                <div class="filter-options">
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span>Spring/Summer</span>
+                    </label>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span>Autumn/Winter</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <div class="filter-header">
+                    <span>Colors</span>
+                    <span class="arrow-right">›</span>
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <div class="filter-header">
+                    <span>Other</span>
+                    <span class="arrow-right">›</span>
+                </div>
+            </div>
+
+            <button class="apply-filters">Apply Filters</button>
+        </aside>
+
+        <main class="product-grid">
+            <div class="product-info-bar">
+                <p class="showing-text">Showing 13-24 of 312 Products</p>
+                <p class="sort-text">Sort by: Most Popular ›</p>
+            </div>
+            <table>
+                <tr>
+                    <td class="product-card">
+                        <a href="shop.html" class="card-link">
+                            <img src="assets/Classic-Denim-Jacket-105389465.jpg" alt="Classic Denim Jacket">
+                            <p class="product-name">Classic Denim Jacket <span class="discount-badge">-20%</span></p>
+                            <p class="product-price">$89.99 <span class="original-price">$112.49</span></p>
+                        </a>
+                        <button type="button" onclick="dodajProizvodUKorpu('Classic Denim Jacket', 89.99, 'assets/Classic-Denim-Jacket-105389465.jpg')">Add to Cart</button>
+                    </td>
+                    <td class="product-card">
+                        <a href="shop.html" class="card-link">
+                            <img src="assets/MTJS1632-Pure-Pima-White_0858-345000-3184686171.jpg" alt="Cotton White T-Shirt">
+                            <p class="product-name">Cotton White T-Shirt</p>
+                            <p class="product-price">$24.99</p>
+                        </a>
+                        <button type="button" onclick="dodajProizvodUKorpu('Cotton White T-Shirt', 24.99, 'assets/MTJS1632-Pure-Pima-White_0858-345000-3184686171.jpg')">Add to Cart</button>
+                    </td>
+                    <td class="product-card">
+                        <a href="shop.html" class="card-link">
+                            <img src="assets/brown-calfskin-leather-sneakers-z1681zkhvc12-4249727460.jpg" alt="Leather Sneakers">
+                            <p class="product-name">Leather Sneakers</p>
+                            <p class="product-price">$129.99</p>
+                        </a>
+                        <button type="button" onclick="dodajProizvodUKorpu('Leather Sneakers', 129.99, 'assets/brown-calfskin-leather-sneakers-z1681zkhvc12-4249727460.jpg')">Add to Cart</button>
+                    </td>
+                    <td class="product-card">
+                        <a href="shop.html" class="card-link">
+                            <img src="assets/58b426cfcdd1386362f5eded7783fe7a-1213985106.jpg" alt="Wool Winter Coat">
+                            <p class="product-name">Wool Winter Coat <span class="discount-badge">-15%</span></p>
+                            <p class="product-price">$199.99 <span class="original-price">$235.28</span></p>
+                        </a>
+                        <button type="button" onclick="dodajProizvodUKorpu('Wool Winter Coat', 199.99, 'assets/58b426cfcdd1386362f5eded7783fe7a-1213985106.jpg')">Add to Cart</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="product-card">
+                        <a href="shop.html" class="card-link">
+                            <img src="assets/21c7650080d88d9a85de3d08e8d79e66-807569261.jpg" alt="Summer Floral Dress">
+                            <p class="product-name">Summer Floral Dress</p>
+                            <p class="product-price">$69.99</p>
+                        </a>
+                        <button type="button" onclick="dodajProizvodUKorpu('Summer Floral Dress', 69.99, 'assets/21c7650080d88d9a85de3d08e8d79e66-807569261.jpg')">Add to Cart</button>
+                    </td>
+                    <td class="product-card">
+                        <a href="shop.html" class="card-link">
+                            <img src="assets/991109709707_01-2945369839.jpg" alt="Slim Fit Jeans">
+                            <p class="product-name">Slim Fit Jeans</p>
+                            <p class="product-price">$79.99</p>
+                        </a>
+                        <button type="button" onclick="dodajProizvodUKorpu('Slim Fit Jeans', 79.99, 'assets/991109709707_01-2945369839.jpg')">Add to Cart</button>
+                    </td>
+                    <td class="product-card">
+                        <a href="shop.html" class="card-link">
+                            <img src="assets/1692800709-f23_04_a03_101303_15589_on_a-2181054969.jpg" alt="Cashmere Sweater">
+                            <p class="product-name">Cashmere Sweater <span class="discount-badge">-25%</span></p>
+                            <p class="product-price">$149.99 <span class="original-price">$199.99</span></p>
+                        </a>
+                        <button type="button" onclick="dodajProizvodUKorpu('Cashmere Sweater', 149.99, 'assets/1692800709-f23_04_a03_101303_15589_on_a-2181054969.jpg')">Add to Cart</button>
+                    </td>
+                    <td class="product-card">
+                        <a href="shop.html" class="card-link">
+                            <img src="assets/Running shoes.jpg" alt="Sport Running Shoes">
+                            <p class="product-name">Sport Running Shoes</p>
+                            <p class="product-price">$119.99</p>
+                        </a>
+                        <button type="button" onclick="dodajProizvodUKorpu('Sport Running Shoes', 119.99, 'assets/Running shoes.jpg')">Add to Cart</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="product-card">
+                        <a href="shop.html" class="card-link">
+                            <img src="assets/1f2c947eeb72de4907ee15c79fabbdbf-3630176793.jpg" alt="Silk Evening Gown">
+                            <p class="product-name">Silk Evening Gown <span class="discount-badge">-30%</span></p>
+                            <p class="product-price">$259.99 <span class="original-price">$371.41</span></p>
+                        </a>
+                        <button type="button" onclick="dodajProizvodUKorpu('Silk Evening Gown', 259.99, 'assets/1f2c947eeb72de4907ee15c79fabbdbf-3630176793.jpg')">Add to Cart</button>
+                    </td>
+                    <td class="product-card">
+                        <a href="shop.html" class="card-link">
+                            <img src="assets/25173910_2-1782381478.jpg" alt="Baseball Cap">
+                            <p class="product-name">Baseball Cap</p>
+                            <p class="product-price">$19.99</p>
+                        </a>
+                        <button type="button" onclick="dodajProizvodUKorpu('Baseball Cap', 19.99, 'assets/25173910_2-1782381478.jpg')">Add to Cart</button>
+                    </td>
+                    <td class="product-card">
+                        <a href="shop.html" class="card-link">
+                            <img src="assets/SD_03_T09_3251_VS_X_EC_0-3351770806.jpg" alt="Leather Belt">
+                            <p class="product-name">Leather Belt</p>
+                            <p class="product-price">$39.99</p>
+                        </a>
+                        <button type="button" onclick="dodajProizvodUKorpu('Leather Belt', 39.99, 'assets/SD_03_T09_3251_VS_X_EC_0-3351770806.jpg')">Add to Cart</button>
+                    </td>
+                    <td class="product-card">
+                        <a href="shop.html" class="card-link">
+                            <img src="assets/canvas-leather-backpack-3856437054.jpg" alt="Canvas Backpack">
+                            <p class="product-name">Canvas Backpack</p>
+                            <p class="product-price">$59.99</p>
+                        </a>
+                        <button type="button" onclick="dodajProizvodUKorpu('Canvas Backpack', 59.99, 'assets/canvas-leather-backpack-3856437054.jpg')">Add to Cart</button>
+                    </td>
+                </tr>
+            </table>
+        </main>
+    </div>
+
+    <div class="pagination">
+        <button class="page-btn">Back</button>
+        <button class="page-number">1</button>
+        <button class="page-number active">2</button>
+        <span class="dots">...</span>
+        <button class="page-number">9</button>
+        <button class="page-number">10</button>
+        <button class="page-btn">Next</button>
+    </div>
+
+    <section class="newsletter-section">
+        <div class="newsletter-container">
+            <div class="newsletter-text">
+                <h2>STAY UP TO DATE ABOUT<br>OUR BEST OFFERS!</h2>
+            </div>
+            <div class="newsletter-form">
+                <input type="email" placeholder="Enter your email address..." aria-label="Email address">
+                <button type="submit">Subscribe to Newsletter</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-light border-top mt-5">
+        <div class="container-fluid py-5">
+            <div class="row g-4">
+                <div class="col-12 col-md-3">
+                    <h5 class="text-uppercase fw-bold mb-3 footer-title">Shop</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a class="text-decoration-none text-muted hover-link" href="shop.html">Dresses</a></li>
+                        <li class="mb-2"><a class="text-decoration-none text-muted hover-link" href="shop.html">Jackets</a></li>
+                        <li class="mb-2"><a class="text-decoration-none text-muted hover-link" href="shop.html">Skirts</a></li>
+                        <li class="mb-2"><a class="text-decoration-none text-muted hover-link" href="shop.html">Shoes & Bags</a></li>
+                        <li class="mb-2"><a class="text-decoration-none text-muted hover-link" href="contact.html">Gift Cards</a></li>
+                        <li class="mb-2"><a class="text-decoration-none text-muted hover-link" href="home.html#sale">Sales & Offers</a></li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-3">
+                    <h5 class="text-uppercase fw-bold mb-3 footer-title">Information</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a class="text-decoration-none text-muted hover-link" href="about.html">About</a></li>
+                        <li class="mb-2"><a class="text-decoration-none text-muted hover-link" href="contact.html">Terms and Conditions</a></li>
+                        <li class="mb-2"><a class="text-decoration-none text-muted hover-link" href="contact.html">Privacy Policy</a></li>
+                        <li class="mb-2"><a class="text-decoration-none text-muted hover-link" href="contact.html">Delivery and Return</a></li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-3">
+                    <h5 class="text-uppercase fw-bold mb-3 footer-title">Customer Support</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a class="text-decoration-none text-muted hover-link" href="contact.html">Contact</a></li>
+                        <li class="mb-2"><a class="text-decoration-none text-muted hover-link" href="contact.html">Help</a></li>
+                        <li class="mb-2"><a class="text-decoration-none text-muted hover-link" href="contact.html">FAQ</a></li>
+                        <li class="mb-2"><a class="text-decoration-none text-muted hover-link" href="cart.html">Order Tracking</a></li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-3">
+                    <h5 class="text-uppercase fw-bold mb-3 footer-title">Company</h5>
+                    <ul class="list-unstyled mb-4">
+                        <li class="mb-2"><a class="text-decoration-none text-muted hover-link" href="about.html">Our Story</a></li>
+                        <li class="mb-2"><a class="text-decoration-none text-muted hover-link" href="about.html">Careers</a></li>
+                        <li class="mb-2"><a class="text-decoration-none text-muted hover-link" href="about.html">Sustainability</a></li>
+                        <li class="mb-2"><a class="text-decoration-none text-muted hover-link" href="about.html">Press</a></li>
+                    </ul>
+                    <div class="d-flex gap-3">
+                        <a href="contact.html" class="text-muted" aria-label="Facebook">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="contact.html" class="text-muted" aria-label="Instagram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                        <a href="contact.html" class="text-muted" aria-label="Twitter">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="border-top py-3 footer-bottom">
+            <div class="container-fluid">
+                <p class="text-center mb-0 text-muted small">
+                    © 2026 Designed and developed by <span class="fw-semibold footer-brand">ITAcademy</span>. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>
+
